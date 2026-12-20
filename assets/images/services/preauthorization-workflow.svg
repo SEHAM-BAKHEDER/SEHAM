@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+ <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c344c"/><stop offset="1" stop-color="#168c86"/></linearGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#b1f3e8" stroke-opacity=".15"/></pattern></defs>
+ <rect width="1200" height="720" fill="url(#bg)"/><rect width="1200" height="720" fill="url(#grid)"/>
+ <rect x="62" y="60" width="1076" height="600" rx="24" fill="#fff"/>
+ <path d="M86 60H1114Q1138 60 1138 84V130H62V84Q62 60 86 60" fill="#f1f7f8"/>
+ <g font-family="Segoe UI,Arial,sans-serif" fill="#183a50">
+  <circle cx="95" cy="94" r="6" fill="#e98680"/><circle cx="115" cy="94" r="6" fill="#e8bd62"/><circle cx="135" cy="94" r="6" fill="#6bc5a4"/>
+  <text x="170" y="103" font-size="25" font-weight="700">Preauthorization workspace</text><text x="910" y="103" font-size="15" fill="#587385">ILLUSTRATIVE INTERFACE</text>
+  <text x="94" y="179" font-size="24" font-weight="700" fill="#087f83">Call center collaboration</text>
+  <rect x="94" y="205" width="245" height="414" rx="15" fill="#eff6f6"/>
+  <text x="116" y="248" font-size="20" font-weight="700">Work queue</text>
+  <g font-size="18" fill="#486575"><text x="116" y="303">New requests</text><text x="116" y="355">Review queue</text><text x="116" y="407">Case notes</text><text x="116" y="459">Decision log</text></g>
+  <rect x="359" y="205" width="746" height="414" rx="15" fill="#f4f8fa" stroke="#d8e5e2"/>
+  <text x="386" y="249" font-size="22" font-weight="700">Request overview</text>
+  <g fill="#fff" stroke="#d8e5e2"><rect x="386" y="273" width="688" height="65" rx="10"/><rect x="386" y="351" width="688" height="65" rx="10"/><rect x="386" y="429" width="688" height="65" rx="10"/></g>
+  <g font-size="18"><text x="409" y="313">Request registration</text><text x="409" y="391">Supporting documents</text><text x="409" y="469">Review and decision</text></g>
+  <g fill="#d6efea"><circle cx="1035" cy="305" r="17"/><circle cx="1035" cy="383" r="17"/><circle cx="1035" cy="461" r="17"/></g>
+  <path d="m1028 305 5 5 10-12m-15 85 5 5 10-12" fill="none" stroke="#087f83" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="386" y="523" width="245" height="55" rx="12" fill="#087f83"/><text x="414" y="557" font-size="19" font-weight="700" fill="#fff">Review workflow</text>
+ </g>
+</svg>
