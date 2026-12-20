@@ -1,6 +1,6 @@
 // Public website settings. Keep private credentials out of this file.
 window.SEHAM_CONFIG = {
-  name: { en: 'Seham Salem Bakheder', ar: 'سهام سالم بخضر' },
+  name: { en: 'Seham Salem Bakheder', ar: 'سهام سالم باخضر' },
   degree: { en: 'M.Sc. Computer Science & Information Technology', ar: 'ماجستير علوم الحاسب وتقنية المعلومات' },
   title: { en: 'Healthcare IT · Software & Systems', ar: 'تقنية المعلومات الصحية · البرمجيات والأنظمة' },
   phone: '+966545166353', whatsapp: '+966545166353', email: 'seham_yam@yahoo.com',
